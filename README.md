@@ -133,7 +133,7 @@ shut down. The dated deployed-route end-to-end proof from when it ran (cross-ses
 recall + contradiction supersede against live Qwen Cloud, with x-fc-request-id
 bindings) is in
 [docs/submission/alibaba-deploy-proof.md](docs/submission/alibaba-deploy-proof.md).
-The links in `docs/submission/` are kept as submitted and no longer work. The instance
+The demo links in `docs/submission/` are kept as submitted and no longer work. The instance
 stored memories in `/tmp` SQLite, so instance recycling reset the store.
 
 ## Honesty and provenance
