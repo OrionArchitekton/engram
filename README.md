@@ -83,7 +83,7 @@ pnpm dev                     # http://localhost:3000
 pnpm test                    # 84 tests (67 engine + 17 route isolation), no network
 ```
 
-Docker (the image the Alibaba Cloud deployment runs; proof in docs/submission/alibaba-deploy-proof.md):
+Docker (the image the Alibaba Cloud deployment ran; proof in docs/submission/alibaba-deploy-proof.md):
 
 ```bash
 docker build --platform linux/amd64 -t engram .
@@ -126,13 +126,15 @@ these frozen replay scenes.
 
 ## Deployment
 
-The backend is live on Alibaba Cloud Function Compute 3.0 (Singapore) as a
-custom-container web function behind https://engram.orionbot.online, with the image
-hosted in Alibaba Cloud Container Registry. The full deployed-route end-to-end proof
-(cross-session recall + contradiction supersede against live Qwen Cloud, with
-x-fc-request-id bindings) is in
+Example only: no hosted instance is running. For the hackathon, the backend ran on
+Alibaba Cloud Function Compute 3.0 (Singapore) as a custom-container web function,
+with the image hosted in Alibaba Cloud Container Registry. That instance has been
+shut down. The dated deployed-route end-to-end proof from when it ran (cross-session
+recall + contradiction supersede against live Qwen Cloud, with x-fc-request-id
+bindings) is in
 [docs/submission/alibaba-deploy-proof.md](docs/submission/alibaba-deploy-proof.md).
-The instance stores memories in `/tmp` SQLite; instance recycling resets the store.
+The hosted demo links in `docs/submission/` are kept as submitted and no longer work. The instance
+stored memories in `/tmp` SQLite, so instance recycling reset the store.
 
 ## Honesty and provenance
 
