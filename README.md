@@ -83,7 +83,7 @@ pnpm dev                     # http://localhost:3000
 pnpm test                    # 84 tests (67 engine + 17 route isolation), no network
 ```
 
-Docker (the image the Alibaba Cloud deployment runs; proof in docs/submission/alibaba-deploy-proof.md):
+Docker (the image the Alibaba Cloud deployment ran; proof in docs/submission/alibaba-deploy-proof.md):
 
 ```bash
 docker build --platform linux/amd64 -t engram .
@@ -133,7 +133,7 @@ shut down. The dated deployed-route end-to-end proof from when it ran (cross-ses
 recall + contradiction supersede against live Qwen Cloud, with x-fc-request-id
 bindings) is in
 [docs/submission/alibaba-deploy-proof.md](docs/submission/alibaba-deploy-proof.md).
-The demo links in `docs/submission/` are kept as submitted and no longer work. The instance
+The hosted demo links in `docs/submission/` are kept as submitted and no longer work. The instance
 stored memories in `/tmp` SQLite, so instance recycling reset the store.
 
 ## Honesty and provenance
